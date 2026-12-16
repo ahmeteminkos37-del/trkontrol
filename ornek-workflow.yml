@@ -1,0 +1,13 @@
+# Kullanacak projede .github/workflows/trkontrol.yml olarak kaydedin.
+name: Türkçe kontrol
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: ahmeteminkos37-del/trkontrol@v0.7.0

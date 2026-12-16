@@ -1,0 +1,9 @@
+haric = ["blog/*"]
+yoksay = ["memoize"]
+
+[terimler]
+"bileşen" = ["component"]
+
+[onem]          # bilgi | uyari | hata
+olasi = "uyari"
+terim = "bilgi"

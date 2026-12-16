@@ -1,0 +1,23 @@
+name: trkontrol
+description: PR'da değişen Türkçe dosyaları denetler
+inputs:
+  yorum:
+    description: GitHub öneri yorumlarını etkinleştir
+    default: "false"
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.13"
+    - run: python -m pip install "$GITHUB_ACTION_PATH"
+      shell: bash
+    - env:
+        GITHUB_TOKEN: ${{ inputs.yorum == 'true' && github.token || '' }}
+        YORUM: ${{ inputs.yorum }}
+      shell: bash
+      run: |
+        args=()
+        if [[ "$YORUM" == true ]]; then args+=(--pr); fi
+        git diff -z --name-only --diff-filter=AMR HEAD^1 HEAD -- '*.md' '*.json' '*.yaml' '*.yml' '*.po' ':!.github' |
+          xargs -0 -r trkontrol --github "${args[@]}" --derlem . --basarisiz hata --

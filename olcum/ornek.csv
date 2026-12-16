@@ -1,0 +1,51 @@
+﻿Dosya,Satır,Bulgu,Öneri,Bulgu değerlendirmesi
+synchronizing-with-effects.md,939,çağırılmaz,çağrılmaz,muhtemel hata
+tutorial-tic-tac-toe.md,2276,söylecektir,söylemektir,muhtemel hata
+preserving-and-resetting-state.md,504,tıkalamak,tıklamak,muhtemel hata
+preserving-and-resetting-state.md,917,tıkladığınzda,tıkladığınızda,muhtemel hata
+removing-effect-dependencies.md,300,linterini,interini,teknik veya belirsiz
+conditional-rendering.md,215,eşyanının,eyşanının,muhtemel hata
+adding-interactivity.md,317,yönetecilerinde,yöneticilerinde,muhtemel hata
+synchronizing-with-effects.md,1600,çağırılmasını,çağrılmasını,muhtemel hata
+passing-data-deeply-with-context.md,856,ikiside,ikisine,muhtemel hata
+tutorial-tic-tac-toe.md,1072,dolduruluğunu,doldurulduğunu,muhtemel hata
+tutorial-tic-tac-toe.md,2505,çağırılan,çağrılan,muhtemel hata
+input.md,155,etkietin,etiketin,muhtemel hata
+tutorial-tic-tac-toe.md,2480,görünütlediğini,görüntülediğini,muhtemel hata
+tutorial-tic-tac-toe.md,1141,solt,salt,muhtemel hata
+useId.md,184,ensasında,esnasında,muhtemel hata
+removing-effect-dependencies.md,17,linterini,interini,teknik veya belirsiz
+input.md,35,proplarını,poplarını,teknik veya belirsiz
+useEffect.md,1445,güncelleyecisini,güncelleyencisini,muhtemel hata
+adding-interactivity.md,357,çağırıldıktan,çağrıldıktan,muhtemel hata
+Fragment.md,282,loglar,lolar,teknik veya belirsiz
+thinking-in-react.md,241,etkilşimlere,etkileşimlere,muhtemel hata
+tutorial-tic-tac-toe.md,2914,kullancak,kullanmak,muhtemel hata
+Profiler.md,7,ağacınının,ağacınızın,muhtemel hata
+conditional-rendering.md,323,boole,bole,teknik veya belirsiz
+choosing-the-state-structure.md,2287,favorileyebilir,favorilenebilir,teknik veya belirsiz
+react-compiler.md,373,reproya,repoya,teknik veya belirsiz
+input.md,39,proplardan,prolardan,teknik veya belirsiz
+useRef.md,258,elamanına,elemanına,muhtemel hata
+synchronizing-with-effects.md,641,çağırılamaz,çağrılamaz,muhtemel hata
+extracting-state-logic-into-a-reducer.md,865,okunarlığı,kunarlığı,muhtemel hata
+reusing-logic-with-custom-hooks.md,277,limitleyicidir,limitlenicidir,teknik veya belirsiz
+passing-data-deeply-with-context.md,875,elamandan,elemandan,muhtemel hata
+reusing-logic-with-custom-hooks.md,214,ndan,ondan,teknik veya belirsiz
+conditional-rendering.md,319,boole,bole,teknik veya belirsiz
+tutorial-tic-tac-toe.md,1323,solt,salt,muhtemel hata
+thinking-in-react.md,666,uyguamaları,uygulamaları,muhtemel hata
+useEffect.md,507,olmadığunda,olmadığında,muhtemel hata
+reusing-logic-with-custom-hooks.md,444,kendinisi,kendinizi,muhtemel hata
+choosing-the-state-structure.md,2289,klayve,klavye,muhtemel hata
+conditional-rendering.md,159,döndüreleceğini,döndürüleceğini,muhtemel hata
+tutorial-tic-tac-toe.md,418,grupladığınza,grupladığına,muhtemel hata
+reusing-logic-with-custom-hooks.md,277,önekiyle,önekliyle,teknik veya belirsiz
+synchronizing-with-effects.md,867,yukırdaki,yukardaki,muhtemel hata
+useEffect.md,1785,çalışyorsa,çalışıyorsa,muhtemel hata
+input.md,362,tanımyabilirsiniz,tanımayabilirsiniz,muhtemel hata
+synchronizing-with-effects.md,651,davraşına,daraşına,muhtemel hata
+useEffect.md,1866,ihtiyacanız,ihtiyacınız,muhtemel hata
+renderToReadableStream.md,350,loglanır,logolanır,teknik veya belirsiz
+input.md,90,araasındaki,arasındaki,muhtemel hata
+adding-interactivity.md,413,sözdimini,sözdizimini,muhtemel hata

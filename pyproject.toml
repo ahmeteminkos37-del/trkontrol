@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trkontrol"
+version = "0.7.0"
+description = "Türkçe çeviri ve doküman kontrol aracı"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = ["python-docx>=1.2", "pypdf>=5", "zemberek-python", "markdown-it-py", "PyYAML", "polib", "wordfreq", "tomli; python_version < '3.11'", "setuptools<81"]
+
+[project.scripts]
+trkontrol = "trkontrol.__main__:main"
+
+[tool.setuptools]
+packages = ["trkontrol"]
+
+[project.gui-scripts]
+trkontrol-gui = "trkontrol.gui:main"
